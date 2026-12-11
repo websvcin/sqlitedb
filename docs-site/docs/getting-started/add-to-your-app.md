@@ -5,7 +5,7 @@ slug: /getting-started/add-to-your-app
 
 # Add it to your app
 
-SqLiteDb is a NuGet package. You add it to an ASP.NET Core app with **one command and two lines of code**, and it brings its own portal, APIs and documentation. There is nothing else to install and no database server to run.
+SqLiteDb is a NuGet package, [WebSvc.SqLiteDb](https://www.nuget.org/packages/WebSvc.SqLiteDb). You add it to an ASP.NET Core app with **one command and two lines of code**, and it brings its own portal, APIs and documentation. There is nothing else to install and no database server to run.
 
 ## What you need
 

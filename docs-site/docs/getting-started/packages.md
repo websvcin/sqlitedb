@@ -9,9 +9,9 @@ SqLiteDb comes as three NuGet packages. Most apps need one of them, not all thre
 
 | Package | Add it to | What it gives you |
 |---|---|---|
-| **`WebSvc.SqLiteDb`** | The ASP.NET Core app that **holds** the databases | The service: files on disk, portal, admin API, data API, table browser, built-in docs. `AddSqLiteDb` and `MapSqLiteDb`. |
-| **`WebSvc.SqLiteDb.Client`** | Any .NET app that **uses** a SqLiteDb service | A typed HTTP client for the admin API and the data API. No dependency on the server package. |
-| **`WebSvc.SqLiteDb.Data`** | Any .NET app with code written for **ADO.NET or Dapper** | `SqLiteDbConnection`, a `DbConnection` over the data API, so `QueryAsync<T>` and `ExecuteAsync` work unchanged. Brings the client with it. |
+| **[`WebSvc.SqLiteDb`](https://www.nuget.org/packages/WebSvc.SqLiteDb)** | The ASP.NET Core app that **holds** the databases | The service: files on disk, portal, admin API, data API, table browser, built-in docs. `AddSqLiteDb` and `MapSqLiteDb`. |
+| **[`WebSvc.SqLiteDb.Client`](https://www.nuget.org/packages/WebSvc.SqLiteDb.Client)** | Any .NET app that **uses** a SqLiteDb service | A typed HTTP client for the admin API and the data API. No dependency on the server package. |
+| **[`WebSvc.SqLiteDb.Data`](https://www.nuget.org/packages/WebSvc.SqLiteDb.Data)** | Any .NET app with code written for **ADO.NET or Dapper** | `SqLiteDbConnection`, a `DbConnection` over the data API, so `QueryAsync<T>` and `ExecuteAsync` work unchanged. Brings the client with it. |
 
 ```bash
 dotnet add package WebSvc.SqLiteDb --prerelease          # the service

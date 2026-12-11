@@ -33,9 +33,9 @@ Run the app, open `/sqlitedb`, and enter the setup code from the log. **[Add it 
 
 | Package | For |
 |---|---|
-| `WebSvc.SqLiteDb` | The app that **holds** the databases: portal, admin API, data API, table browser. |
-| `WebSvc.SqLiteDb.Client` | Any .NET app that **uses** a SqLiteDb service. |
-| `WebSvc.SqLiteDb.Data` | Code written for **ADO.NET or Dapper**: a `DbConnection` over the data API. |
+| [`WebSvc.SqLiteDb`](https://www.nuget.org/packages/WebSvc.SqLiteDb) | The app that **holds** the databases: portal, admin API, data API, table browser. |
+| [`WebSvc.SqLiteDb.Client`](https://www.nuget.org/packages/WebSvc.SqLiteDb.Client) | Any .NET app that **uses** a SqLiteDb service. |
+| [`WebSvc.SqLiteDb.Data`](https://www.nuget.org/packages/WebSvc.SqLiteDb.Data) | Code written for **ADO.NET or Dapper**: a `DbConnection` over the data API. |
 
 ## What you get
 

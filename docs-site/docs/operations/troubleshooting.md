@@ -8,7 +8,7 @@ slug: /operations/troubleshooting
 ## Installing
 
 ### `dotnet add package` says it cannot find WebSvc.SqLiteDb
-The package is a pre-release, and `dotnet add package` looks for stable versions unless told otherwise. Add `--prerelease`, or give the version: `dotnet add package WebSvc.SqLiteDb --version 0.1.0-alpha.1`.
+The package is a pre-release, and `dotnet add package` looks for stable versions unless told otherwise. Add `--prerelease`, or give the version: `dotnet add package WebSvc.SqLiteDb --version 0.1.0-alpha.2`.
 
 ### The app does not start: `SqLiteDb:RootPath '…' is not valid`
 `RootPath` must be one segment starting with a slash, such as `/sqlitedb` or `/data`. `/a/b` and `sqlitedb` are refused.

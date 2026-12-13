@@ -19,7 +19,7 @@ dotnet add package WebSvc.SqLiteDb.Client --prerelease   # call it from .NET
 dotnet add package WebSvc.SqLiteDb.Data --prerelease     # use it through Dapper / ADO.NET
 ```
 
-All three are pre-release `0.1.0-alpha.1`, MIT licensed.
+All three are pre-releases and MIT licensed. The service is at `0.1.0-alpha.2`; the client and the ADO.NET provider are at `0.1.0-alpha.1` and work with it.
 
 ## Which one do I need?
 

@@ -5,6 +5,12 @@ slug: /changelog
 
 # Changelog
 
+## 0.1.0-alpha.2
+
+- **Security:** moves to `Microsoft.Data.Sqlite` 8.0.34, because the version used before brought in a SQLite library with a known vulnerability. Please update.
+- Uses `Dapper` 2.1.100.
+- Nothing else changed: no setting, address or database needs to be touched.
+
 ## 0.1.0-alpha.1
 
 First pre-release.

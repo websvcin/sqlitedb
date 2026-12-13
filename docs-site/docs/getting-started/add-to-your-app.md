@@ -19,7 +19,7 @@ dotnet add package WebSvc.SqLiteDb --prerelease
 ```
 
 :::info Why `--prerelease`
-SqLiteDb is a pre-release (`0.1.0-alpha.2`). Without `--prerelease`, `dotnet add package` looks only for stable versions and says it cannot find one. Pinning the version works too: `dotnet add package WebSvc.SqLiteDb --version 0.1.0-alpha.1`.
+SqLiteDb is a pre-release (`0.1.0-alpha.2`). Without `--prerelease`, `dotnet add package` looks only for stable versions and says it cannot find one. Pinning the version works too: `dotnet add package WebSvc.SqLiteDb --version 0.1.0-alpha.2`.
 :::
 
 Or in your `.csproj`:

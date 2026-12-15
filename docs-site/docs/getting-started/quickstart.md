@@ -38,7 +38,7 @@ dotnet run --urls http://localhost:5070
 
 The log prints a **setup code** (it is also in `App_Data/sqlitedb/setup-code.txt`).
 
-1. Open `http://localhost:5070/sqlitedb`. The page says **Set up SqLiteDb**.
+1. Open `http://localhost:5070/sqlitedb/portal`. The page says **Set up SqLiteDb**.
 2. Enter the code, choose a **user name** and a **password** (at least 12 characters, twice), and finish.
 3. You are shown the **admin token** once (`sla_…`). Copy it. It lets scripts and other services call the admin API.
 

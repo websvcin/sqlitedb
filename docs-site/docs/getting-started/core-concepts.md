@@ -13,7 +13,7 @@ slug: /getting-started/core-concepts
 | **Database token** (`slt_…`) | The main credential of one database, read and write. Made with the database; replaceable. |
 | **Key** (`slk_…`) | An extra credential for one database: named, **read** or **read-write**, optionally expiring, revocable on its own. Also called a developer key. |
 | **State** | `Active`, or `Locked` (an administrator paused it; the file is kept). |
-| **Portal** | The web page at `/sqlitedb` for people. |
+| **Portal** | The web page at `/sqlitedb/portal` for people. |
 | **Table browser** | Your SqliteAdmin console at `/sqliteadmin`: browse, edit, export and run any SQL. Same sign-in as the portal. |
 | **Setup code** | A one-time code that proves you control the server during first-time setup. |
 

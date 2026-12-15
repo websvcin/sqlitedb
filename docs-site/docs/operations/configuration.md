@@ -10,6 +10,7 @@ Every setting is optional. They live in the `SqLiteDb` section (`SqLiteDb:MaxRow
 | Setting | Default | Meaning |
 |---|---|---|
 | `RootPath` | `/sqlitedb` | Where the product answers. One segment starting with a slash. |
+| `HomePage` | `true` | Shows a public page at the root address that says what the product is and leads to sign-in. `false` sends visitors straight to the portal |
 | `DataPath` | `App_Data/sqlitedb` under the app | Folder for `registry.db`, `databases/` and `console/`. Use an absolute folder outside the deployed app in production; a relative one is read from the folder the process starts in. |
 | `PublicUrl` | taken from the request | The address callers reach the service at, used in the addresses it returns. Set it behind a reverse proxy. |
 | `AdminToken` | made at setup | Use a fixed admin token from configuration. |

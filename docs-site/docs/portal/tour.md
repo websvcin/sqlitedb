@@ -5,7 +5,7 @@ slug: /portal/tour
 
 # The portal, screen by screen
 
-Open `/sqlitedb` and sign in. The menu on the left has these screens.
+Open `/sqlitedb/portal` and sign in. The menu on the left has these screens.
 
 ## Overview
 

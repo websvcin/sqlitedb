@@ -6,7 +6,7 @@
 
 📖 **[Documentation](https://websvcin.github.io/sqlitedb/)** · 🧩 Family: [LoginLink](https://websvcin.github.io/loginlink/) · [CrudApi](https://websvcin.github.io/crudapi/) · [PayLink](https://websvcin.github.io/paylink/)
 
-> **Pre-release (0.1.0-alpha.2).** Covered by automated tests, including tests that run DbManagement against a real SqLiteDb. Not yet used in production. Try it on test data first.
+> **Pre-release (0.1.0-alpha.3).** Covered by automated tests, including tests that run DbManagement against a real SqLiteDb. Not yet used in production. Try it on test data first.
 
 This repository holds the **documentation**. The packages are on NuGet.
 
@@ -27,7 +27,7 @@ app.MapSqLiteDb();                                     // 2
 app.Run();
 ```
 
-Run the app, open `/sqlitedb`, and enter the setup code from the log. **[Add it to your app](https://websvcin.github.io/sqlitedb/getting-started/add-to-your-app)** has every step, and the **[Quickstart](https://websvcin.github.io/sqlitedb/getting-started/quickstart)** takes about five minutes.
+Run the app, open `/sqlitedb/portal`, and enter the setup code from the log. **[Add it to your app](https://websvcin.github.io/sqlitedb/getting-started/add-to-your-app)** has every step, and the **[Quickstart](https://websvcin.github.io/sqlitedb/getting-started/quickstart)** takes about five minutes.
 
 ## The packages
 

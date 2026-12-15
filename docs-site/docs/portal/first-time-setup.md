@@ -10,7 +10,7 @@ The portal is closed until someone has chosen the user and password. You do it o
 ## What happens
 
 1. On the first start, with no console password in the configuration, the service writes a **one-time setup code** to `setup-code.txt` in the data folder and to the log. Only a hash of it is kept.
-2. Open `/sqlitedb`. The page says **Set up SqLiteDb**.
+2. Open `/sqlitedb/portal`. The page says **Set up SqLiteDb**.
 3. Enter the code, a **user name** (3 to 32 letters, digits, dots, dashes or underscores) and a **password** (at least 12 characters, twice).
 4. When you finish, the first **admin token** (named *Setup*) is made and shown **once** on screen. Copy it. If an admin token is set in the configuration (`SqLiteDb:AdminToken`), none is made: that one is used.
 5. The code file is deleted and setup cannot be run again. You sign in with the user and password you chose.

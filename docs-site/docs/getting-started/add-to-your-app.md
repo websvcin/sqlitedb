@@ -19,13 +19,13 @@ dotnet add package WebSvc.SqLiteDb --prerelease
 ```
 
 :::info Why `--prerelease`
-SqLiteDb is a pre-release (`0.1.0-alpha.2`). Without `--prerelease`, `dotnet add package` looks only for stable versions and says it cannot find one. Pinning the version works too: `dotnet add package WebSvc.SqLiteDb --version 0.1.0-alpha.2`.
+SqLiteDb is a pre-release (`0.1.0-alpha.3`). Without `--prerelease`, `dotnet add package` looks only for stable versions and says it cannot find one. Pinning the version works too: `dotnet add package WebSvc.SqLiteDb --version 0.1.0-alpha.3`.
 :::
 
 Or in your `.csproj`:
 
 ```xml
-<PackageReference Include="WebSvc.SqLiteDb" Version="0.1.0-alpha.2" />
+<PackageReference Include="WebSvc.SqLiteDb" Version="0.1.0-alpha.3" />
 ```
 
 ## 2. Add two lines to `Program.cs`
@@ -57,7 +57,7 @@ warn: WebSvc.SqLiteDb.Storage.Registry[0]
       SqLiteDb needs first-time setup. Open /sqlitedb/portal and enter the setup code 93C2-234B-47C9 (also in …/App_Data/sqlitedb/setup-code.txt). It works once.
 ```
 
-Open `http://localhost:<your port>/sqlitedb`, enter the code, choose a user name and a password, and copy the **admin token** it shows you once. See [First-time setup](../portal/first-time-setup).
+Open `http://localhost:<your port>/sqlitedb/portal`, enter the code, choose a user name and a password, and copy the **admin token** it shows you once. See [First-time setup](../portal/first-time-setup).
 
 ## What you get
 
@@ -65,7 +65,8 @@ With the default settings, your app now answers at:
 
 | Address | What | Who uses it |
 |---|---|---|
-| `/sqlitedb` | The **portal**: create and manage databases, keys and admin tokens | People, after signing in |
+| `/sqlitedb` | The **public page**: what SqLiteDb is, with the way to sign in | Anyone |
+| `/sqlitedb/portal` | The **portal**: create and manage databases, keys and admin tokens | People, after signing in |
 | `/sqliteadmin` | The **table browser**: browse, edit, export and query any database | People, with the same sign-in |
 | `/sqlitedb/admin/v1/…` | The [admin API](../api/admin-api) | Scripts and services, with an admin token |
 | `/sqlitedb/v1/db/{name}/…` | The [data API](../api/data-api) | The application that uses one database, with its token or a key |

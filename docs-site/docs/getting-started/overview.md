@@ -18,7 +18,7 @@ builder.Services.AddSqLiteDb(builder.Configuration);
 app.MapSqLiteDb();
 ```
 
-Open `/sqlitedb` and follow the first-time setup. [Add it to your app](/getting-started/add-to-your-app) has the details, and the [Quickstart](/getting-started/quickstart) takes about five minutes.
+Open `/sqlitedb/portal` and follow the first-time setup. [Add it to your app](/getting-started/add-to-your-app) has the details, and the [Quickstart](/getting-started/quickstart) takes about five minutes.
 
 It **holds** databases. It does not decide who may have one: it has no tenants, products or quotas of its own. Those belong to whatever calls it, for example [DbManagement](/guides/use-with-dbmanagement), which provisions SQLite databases here the way it provisions MySQL databases on Plesk or cPanel.
 

@@ -5,6 +5,11 @@ slug: /changelog
 
 # Changelog
 
+## 0.1.0-alpha.3
+
+- The root address shows a public page that says what SqLiteDb is. It is open to everyone; **Sign in** appears only for addresses in `ConsoleAllowedIps`. Turn it off with `HomePage`.
+- Carries its own description for SuiteApp.
+
 ## 0.1.0-alpha.2
 
 - **Security:** moves to `Microsoft.Data.Sqlite` 8.0.34, because the version used before brought in a SQLite library with a known vulnerability. Please update.

@@ -4,7 +4,7 @@
 >
 > Real SQLite files on disk, each with its own access token. Applications use them over a small HTTP API; people manage them in a web portal, a bit like phpMyAdmin in front of a MySQL server.
 
-📖 **[Documentation](https://websvcin.github.io/sqlitedb/)** · 🧩 Family: [LoginLink](https://websvcin.github.io/loginlink/) · [CrudApi](https://websvcin.github.io/crudapi/) · [PayLink](https://websvcin.github.io/paylink/)
+📖 **[Documentation](https://websvcin.github.io/sqlitedb/)** · 🧩 Family: [SuiteApp](https://websvcin.github.io/suite-apps/) · [LoginLink](https://websvcin.github.io/loginlink/) · [CrudApi](https://websvcin.github.io/crudapi/) · [PayLink](https://websvcin.github.io/paylink/)
 
 > **Pre-release (0.1.0-alpha.3).** Covered by automated tests, including tests that run DbManagement against a real SqLiteDb. Not yet used in production. Try it on test data first.
 

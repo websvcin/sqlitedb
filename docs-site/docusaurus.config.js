@@ -57,6 +57,7 @@ const config = {
           { title: 'More', items: [
             { label: 'GitHub', href: 'https://github.com/websvcin/sqlitedb' },
             { label: 'NuGet: WebSvc.SqLiteDb', href: 'https://www.nuget.org/packages/WebSvc.SqLiteDb' },
+            { label: 'SuiteApp docs', href: 'https://websvcin.github.io/suite-apps/' },
             { label: 'LoginLink docs', href: 'https://websvcin.github.io/loginlink/' },
             { label: 'CrudApi docs', href: 'https://websvcin.github.io/crudapi/' },
             { label: 'PayLink docs', href: 'https://websvcin.github.io/paylink/' },
